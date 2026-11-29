@@ -1,0 +1,4 @@
+public/
+public-local/
+*.bak*
+__pycache__/
