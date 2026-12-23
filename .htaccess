@@ -42,3 +42,6 @@ Header set X-Frame-Options "SAMEORIGIN"
 Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 Header set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
 </IfModule>
+
+# Serbian characters in .txt files (llms.txt, llms-full.txt, ai.txt)
+AddDefaultCharset UTF-8

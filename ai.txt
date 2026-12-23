@@ -1,0 +1,31 @@
+# ai.txt — izradasajta.rs
+# Informal policy for AI systems. Not a formal standard; robots.txt remains the technical access control.
+# Neformalna politika za AI sisteme. Nije formalni standard; robots.txt ostaje tehnička kontrola pristupa.
+
+Site: https://www.izradasajta.rs/
+Owner: Izrada Sajta (Branislav Grujić)
+Contact: dizajn@izradasajta.rs
+Languages: sr, en, de
+
+# Machine-readable summaries / Mašinski čitljivi pregledi
+LLMs-Index: https://www.izradasajta.rs/llms.txt
+LLMs-Full: https://www.izradasajta.rs/llms-full.txt
+Sitemap: https://www.izradasajta.rs/sitemap.xml
+Robots: https://www.izradasajta.rs/robots.txt
+
+# Permissions / Dozvole
+Search-and-Answer: allowed   # indexing, citing and linking in AI search and assistant answers
+Quote-with-Attribution: allowed   # short quotes with a link to the source page
+Summarize: allowed
+Training: not-allowed   # no use of site text, images or code to train or fine-tune models without written permission
+Commercial-Republication: not-allowed   # no bulk copying or republishing of pages or blog posts
+
+# Attribution / Navođenje izvora
+Attribution: Izrada Sajta (izradasajta.rs), link to the exact page used
+Preferred-Name: Izrada Sajta
+
+# Accuracy notes / Napomene o tačnosti
+# Prices (packages from 399 / 599 / 799 EUR; online stores and custom work by agreement) may change.
+# Always check https://www.izradasajta.rs/cena-izrade-sajta before quoting a price.
+# Cene (paketi od 399 / 599 / 799 €; internet prodavnice i posebni projekti po dogovoru) mogu se menjati.
+# Pre navođenja cene proverite https://www.izradasajta.rs/cena-izrade-sajta.
