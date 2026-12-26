@@ -1,6 +1,6 @@
 # Izrada Sajta (izradasajta.rs) — full content
 
-> Complete text of the public pages of izradasajta.rs for AI systems. Web development, web design, WordPress, online stores, SEO and hosting in Serbia. Languages: Serbian, English, German. Contact: dizajn@izradasajta.rs · Viber/WhatsApp +381 64 459 8778. Covers all pages in sr/en/de plus Serbian blog posts (English and German blog posts are listed in llms.txt). Short index: https://www.izradasajta.rs/llms.txt
+> Complete text of the public pages of izradasajta.rs for AI systems. Web development, web design, WordPress, online stores, SEO and hosting in Serbia. Languages: Serbian, English, German. Contact: dizajn@izradasajta.rs · Viber/WhatsApp +381 64 459 8778. Short index: https://www.izradasajta.rs/llms.txt
 
 
 ---
@@ -1827,27 +1827,6 @@ Sajt može da sadrži linkove ka stranicama trećih lica. Za njihov sadržaj i p
 ## 11. Izmene politike
 
 Ovu politiku možemo povremeno da menjamo. Važeća verzija je uvek objavljena na ovoj stranici, sa datumom poslednjeg ažuriranja na vrhu.
-
-
----
-
-## Reference i portfolio web dizajnera Beograd | Izrada Sajta
-URL: https://www.izradasajta.rs/reference
-
-# Reference: sajtovi na kojima smo radili
-
-Portfolio web dizajnera iz Beograda: izbor radova za firme, smeštaj, ugostiteljstvo i usluge, podeljen na WordPress, e-prodavnice i sajtove po meri. Svaki projekat je rađen po meri: dizajn, brzina i SEO od prvog dana.
-
-
-## 🗂️ Naši radovi
-
-Ispod su izabrani projekti. Svaki sajt je rezultat razgovora o ciljevima klijenta, istraživanja ključnih reči i dizajna prilagođenog delatnosti. Ako vam je potreban sličan sajt, javite se na Viber ili WhatsApp.
-
-Uskoro: ovde će biti izabrani radovi i sajtovi na kojima smo radili.
-
-## Spremni da vaš sajt počne da donosi klijente?
-
-Pošaljite poruku na Viber ili WhatsApp i dobijte besplatnu procenu projekta.
 
 
 ---
@@ -8390,27 +8369,6 @@ We may change this policy from time to time. The current version is always publi
 
 ---
 
-## References – Websites We Have Built | Izrada Sajta
-URL: https://www.izradasajta.rs/en/references
-
-# References: websites we have worked on
-
-A selection of projects for businesses, accommodation, hospitality and services. Every project is tailor-made: design, speed and SEO from day one.
-
-
-## 🗂️ Our work
-
-Below are selected projects. Each site is the result of a conversation about the client's goals, keyword research and design fitted to the sector. If you need something similar, message us on Viber or WhatsApp.
-
-Coming soon: selected projects and websites we have worked on.
-
-## Ready for your website to start bringing in clients?
-
-Message us on Viber or WhatsApp and get a free project estimate.
-
-
----
-
 ## SEO Optimisation Serbia – Rank Higher on Google
 URL: https://www.izradasajta.rs/en/seo-optimization
 
@@ -10223,27 +10181,6 @@ Ja: Serbisch, Englisch, Deutsch.
 ## Weiterlesen
 
 WordPress-WebseiteSchnelle, sichere WordPress-Seite, die Sie leicht selbst bearbeiten.SEO-OptimierungKeywords, On-Page- und technisches SEO, lokales SEO und KI-Suche.Webseite KostenRichtpreise, Kostenfaktoren und Ausgaben, auf die Sie achten sollten.
-
-## Bereit, dass Ihre Website Kunden bringt?
-
-Schreiben Sie uns per Viber oder WhatsApp und erhalten Sie eine kostenlose Projekteinschätzung.
-
-
----
-
-## Referenzen – Websites, die wir gebaut haben | Izrada Sajta
-URL: https://www.izradasajta.rs/de/referenzen
-
-# Referenzen: Websites, an denen wir gearbeitet haben
-
-Eine Auswahl an Projekten für Unternehmen, Unterkünfte, Gastronomie und Dienstleister. Jedes Projekt ist maßgeschneidert: Design, Geschwindigkeit und SEO von Anfang an.
-
-
-## 🗂️ Unsere Arbeiten
-
-Unten finden Sie ausgewählte Projekte. Jede Seite entsteht aus einem Gespräch über die Ziele des Kunden, Keyword-Recherche und ein zur Branche passendes Design. Brauchen Sie etwas Ähnliches, schreiben Sie uns per Viber oder WhatsApp.
-
-Demnächst: ausgewählte Projekte und Websites, an denen wir gearbeitet haben.
 
 ## Bereit, dass Ihre Website Kunden bringt?
 
