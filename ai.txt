@@ -25,7 +25,7 @@ Attribution: Izrada Sajta (izradasajta.rs), link to the exact page used
 Preferred-Name: Izrada Sajta
 
 # Accuracy notes / Napomene o tačnosti
-# Prices (packages from 399 / 599 / 799 EUR; online stores and custom work by agreement) may change.
+# Prices (packages from 497 / 797 / 1497 EUR; online stores from 1197 EUR; maintenance 49 or 79 EUR a month; custom work by agreement) may change.
 # Always check https://www.izradasajta.rs/cena-izrade-sajta before quoting a price.
-# Cene (paketi od 399 / 599 / 799 €; internet prodavnice i posebni projekti po dogovoru) mogu se menjati.
+# Cene (paketi od 497 / 797 / 1.497 €; internet prodavnice od 1.197 €; održavanje 49 ili 79 € mesečno; posebni projekti po dogovoru) mogu se menjati.
 # Pre navođenja cene proverite https://www.izradasajta.rs/cena-izrade-sajta.
